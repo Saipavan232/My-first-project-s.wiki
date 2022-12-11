@@ -1,5 +1,5 @@
 |SI.no|name|place|branch|hobby|photo|
 |-----|----|-----|------|-----|-----|
-|01|Sai Pavan|Bellari|Biomedical|sports,rider|
+|01|Sai Pavan|Bellari|Biomedical|sports,rider|![IMG-20221211-WA0003](https://user-images.githubusercontent.com/120305071/206913042-aca6fc80-dfc1-4cce-9e8c-ed89aaf2775d.jpg)
 |02|Suma Nandeppa Daddimani|jamkhandi Bagalkot|EE|drawing,study|
 |03|snehal.G.Gujjar|Belgavi|Artificial intelligence|Artand craft|
